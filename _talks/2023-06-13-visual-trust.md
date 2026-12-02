@@ -8,4 +8,4 @@ date: 2023-06-13
 location: "Barcelona, Spain"
 ---
 
-In this talk at an international visual anthropology conference, I presented the history of medical imaging and the current use of Artificial Intelligence for medical image diagnosis. More details about the program of the conference can be found in this [link](https://www.visualtrust.ub.edu/events-and-news/fieldwork-in-oslo-social-images-1/).
+In this talk at an international visual anthropology conference, I presented the history of medical imaging and the current use of Artificial Intelligence for medical image diagnosis. More details about the program of the conference can be found in this [link](https://www.visualtrust.ub.edu/es/notas-de-campo/visualizacion-de-datos-conocimiento-y-estetica-cientifica-por-amelia-jimenez-sanchez/).
