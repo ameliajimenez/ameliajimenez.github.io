@@ -1,0 +1,83 @@
+/* Talks page, rendered from _data/talks.yml by _pages/talks.html.
+   Same colours as the publications page. */
+.talks {
+  --t-accent: #2a7f98;
+  --t-accent-soft: #e6f3f7;
+  --t-text: #494e52;
+  --t-muted: #7a8288;
+  --t-rule: #e3e6e8;
+}
+
+.talks-summary {
+  display: flex; flex-wrap: wrap; gap: 0.5em 1.4em;
+  font-size: 0.85em; color: var(--t-muted);
+  margin: 0 0 1.8em;
+}
+.talks-summary strong { color: var(--t-accent); font-size: 1.25em; margin-right: 0.15em; }
+
+.talk-group { margin: 0 0 1.9em; }
+.talk-title {
+  font-size: 1.02em;
+  line-height: 1.4;
+  margin: 0 0 0.45em;
+  padding-bottom: 0.35em;
+  border-bottom: 2px solid var(--t-accent);
+}
+.talk-paper {
+  display: inline-flex; align-items: center; gap: 0.3em;
+  margin-left: 0.4em; padding: 0.05em 0.55em;
+  border: 1px solid var(--t-rule); border-radius: 999px;
+  font-size: 0.68em; font-weight: 400; vertical-align: 0.15em;
+  color: var(--t-text) !important; text-decoration: none !important; white-space: nowrap;
+}
+.talk-paper:hover { border-color: var(--t-accent); color: var(--t-accent) !important; background: var(--t-accent-soft); }
+
+.talk-events { list-style: none; margin: 0; padding: 0; }
+.talk-event {
+  display: grid;
+  grid-template-columns: 5.5em 1fr auto;
+  column-gap: 1em;
+  align-items: baseline;
+  padding: 0.5em 0;
+  border-bottom: 1px dashed var(--t-rule);
+  margin: 0;
+}
+.talk-event:last-child { border-bottom: 0; }
+
+.talk-date { font-size: 0.8em; font-weight: 700; color: var(--t-accent); white-space: nowrap; }
+.talk-where { font-size: 0.85em; line-height: 1.4; }
+.talk-venue { color: var(--t-text); }
+.talk-location { color: var(--t-muted); margin-left: 0.5em; white-space: nowrap; font-size: 0.92em; }
+.talk-location i { font-size: 0.85em; margin-right: 0.1em; }
+
+.talk-tags { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.35em; }
+.talk-type {
+  display: inline-flex; align-items: center;
+  padding: 0.1em 0.6em;
+  border-radius: 999px;
+  background: #f1f2f3; color: var(--t-muted);
+  font-size: 0.7em; font-weight: 700; line-height: 1.6; white-space: nowrap;
+}
+
+/* event name links to the talk's page; small icon after it opens the video */
+.talk-venue--link {
+  color: var(--t-text) !important;
+  text-decoration: underline dotted var(--t-muted) !important;
+  text-underline-offset: 0.2em;
+}
+.talk-venue--link:hover { color: var(--t-accent) !important; text-decoration-color: var(--t-accent) !important; }
+.talk-video {
+  margin-left: 0.2em;
+  color: #c4302b !important;            /* YouTube red; Vimeo icons use the same, for one look */
+  text-decoration: none !important;
+  font-size: 0.95em;
+}
+.talk-video:hover { opacity: 0.75; }
+
+/* phones: date and tags on one line, venue below */
+@media (max-width: 600px) {
+  .talk-event { grid-template-columns: auto 1fr; row-gap: 0.3em; }
+  .talk-where { grid-column: 1 / -1; grid-row: 2; }
+  .talk-tags { justify-content: flex-end; }
+  .talk-location { display: block; margin-left: 0; }
+}

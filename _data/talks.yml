@@ -1,0 +1,100 @@
+# Talks and presentations shown on /talks/
+# One group per topic; groups appear in the order written here.
+# Inside a group, list the events newest first.
+#
+#   title:  talk title
+#   paper:  (optional) id of the related entry in files/publications.bib;
+#           adds a "Paper" link to that publication
+#   events:
+#     - date:     "2026-06"            (year-month)
+#       event:    who / what event
+#       location: city (country code), or Online
+#       type:     invited | conference | symposium | lecture | defense   -> talks
+#                 conference-poster | symposium-poster                   -> posters
+#                 talk-poster                                            -> talk & poster
+#       video:    (optional) recording URL
+#       page:     (optional) URL of a page about the talk on this site
+
+- title: "Medical imaging is not “small computer vision”: Insights into machine learning research practices"
+  events:
+    - { date: "2026-06", event: "VIOS Group, University of Edinburgh", location: "Online", type: invited }
+    - { date: "2026-02", event: "BSC – Barcelona Supercomputing Center", location: "Barcelona (ES)", type: invited }
+
+- title: "In the picture: medical imaging datasets, artifacts, and their living review"
+  paper: jimenez2025picture
+  events:
+    - { date: "2026-12", event: "Andaluz.IA 2026", location: "Málaga (ES)", type: symposium }
+    - { date: "2026-11", event: "FAIMI 2026 Online Symposium", location: "Online", type: invited }
+    - { date: "2025-06", event: "ACM FAccT Conference", location: "Athens (GR)", type: conference, video: "https://www.youtube.com/watch?v=hQF588Isufs" }
+    - { date: "2025-05", event: "Datasets through the Looking-Glass Webinar", location: "Online", type: invited }
+    - { date: "2025-05", event: "Medical Image Analysis Lab, Simon Fraser University", location: "Online", type: invited }
+
+- title: "Copycats: the many lives of a publicly available medical imaging dataset"
+  paper: jimenez2024copycats
+  events:
+    - { date: "2025-10", event: "Open Source Initiative Deep Dive: Data Governance Conference", location: "Online", type: invited }
+    - { date: "2025-02", event: "Joint Seminar by Aalborg University and ITU", location: "Copenhagen (DK)", type: invited }
+    - { date: "2025-02", event: "Albarqouni Lab", location: "Bonn (DE)", type: invited }
+    - { date: "2024-12", event: "NeurIPS 2024", location: "Vancouver (CA)", type: conference-poster, video: "https://neurips.cc/virtual/2024/poster/97652" }
+    - { date: "2024-12", event: "Women in Machine Learning Workshop @ NeurIPS", location: "Vancouver (CA)", type: symposium-poster }
+    - { date: "2024-12", event: "Andaluz.IA 2024", location: "Jaén (ES)", type: symposium, page: "/talks/2024-12-20-andaluzia-copycats" }
+    - { date: "2024-10", event: "Digitalization, Data Science and AI – D3A 2.0", location: "Nyborg Strand (DK)", type: symposium-poster }
+    - { date: "2024-09", event: "In the Picture: Medical Imaging Datasets Workshop", location: "Nyborg Strand (DK)", type: symposium }
+
+- title: "Open science and artificial intelligence applied to medicine"
+  events:
+    - { date: "2024-06", event: "AI Working Group of the Parliament of Andalusia", location: "Seville (ES)", type: invited, video: "https://youtu.be/AuUs1YnPsA4", page: "/talks/2024-06-18-parliament-andalusia" }
+
+- title: "Detecting shortcuts in medical images – a case study in chest X-rays"
+  paper: jimenez2023detecting
+  events:
+    - { date: "2024-02", event: "Digitalization, Data Science and AI – D3A 1.0", location: "Nyborg Strand (DK)", type: symposium-poster }
+    - { date: "2023-12", event: "Andaluz.IA 2023", location: "Seville (ES)", type: symposium-poster }
+    - { date: "2023-04", event: "ISBI 2023", location: "Cartagena (CO)", type: conference-poster }
+    - { date: "2022-12", event: "Women in Machine Learning Workshop @ NeurIPS", location: "New Orleans (online)", type: symposium-poster }
+
+- title: "Medical imaging: inside out"
+  events:
+    - { date: "2023-10", event: "University of Copenhagen", location: "Copenhagen (DK)", type: lecture }
+    - { date: "2023-06", event: "Visual Trust Conference 2023", location: "Barcelona (ES)", type: invited, page: "/talks/2023-06-13-visual-trust" }
+
+- title: "My journey with data science"
+  events:
+    - { date: "2023-02", event: "Danish Data Science Academy Mentor", location: "Odense (DK)", type: invited, page: "/talks/2023-02-06-ddsa" }
+    - { date: "2022-06", event: "1st We Run the World: showcasing young Andalusian women talent", location: "Baeza (ES)", type: invited }
+    - { date: "2022-01", event: "PhD seminar @ Pompeu Fabra University", location: "Online", type: invited }
+    - { date: "2021-03", event: "Escola Sol Ixent – #100tífiques", location: "Mataró (online)", type: invited }
+    - { date: "2019-03", event: "High school IES Milà i Fontanals – Science Capsules", location: "Barcelona (ES)", type: invited }
+
+- title: "Augmenting chest X-ray datasets with non-expert annotations"
+  paper: cheplygina2025augmenting
+  events:
+    - { date: "2023-10", event: "Towards the Next Generation of Computer Vision Datasets Workshop @ ICCV", location: "Paris (FR)", type: symposium-poster }
+
+- title: "Curriculum learning for improved femur fracture classification: scheduling data with prior knowledge and uncertainty"
+  paper: jimenez2022curriculum
+  events:
+    - { date: "2022-12", event: "Women in Machine Learning Workshop @ NeurIPS", location: "New Orleans (online)", type: symposium-poster }
+
+- title: "Learning representations for medical image diagnosis: impact of curriculum training and architectural design"
+  paper: jimenez2021learning
+  events:
+    - { date: "2021-11", event: "Helmholtz Munich", location: "Munich (DE)", type: invited, page: "/talks/2021-11-26-helmholtz" }
+    - { date: "2021-11", event: "McGill University", location: "Online", type: invited }
+    - { date: "2021-10", event: "Pompeu Fabra University", location: "Barcelona (ES)", type: defense, video: "https://www.youtube.com/watch?v=RvlRW6g_7Co", page: "/talks/2021-10-14-phd-thesis" }
+
+- title: "Precise proximal femur fracture classification for interactive training and surgical planning"
+  paper: jimenez2020precise
+  events:
+    - { date: "2020-06", event: "IPCAI 2020", location: "Munich (online)", type: conference, video: "https://vimeo.com/429545663/1ad3988e2e", page: "/talks/2020-04-25-ipcai" }
+
+- title: "Medical-based deep curriculum learning for improved fracture classification"
+  paper: jimenez2019medical
+  events:
+    - { date: "2019-12", event: "Deep Learning Barcelona – DLBCN 2019", location: "Barcelona (ES)", type: symposium-poster }
+    - { date: "2019-10", event: "MICCAI 2019", location: "Shenzhen (CN)", type: conference-poster, page: "/talks/2019-10-15-miccai" }
+
+- title: "Capsule networks against medical imaging data challenges"
+  paper: jimenez2018capsule
+  events:
+    - { date: "2018-10", event: "LABELS Workshop @ MICCAI 2018", location: "Granada (ES)", type: talk-poster, page: "/talks/2018-09-16-labels" }

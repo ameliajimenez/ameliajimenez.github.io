@@ -62,10 +62,5 @@ table, tr, td {
             <td> New preprint! <a href="https://arxiv.org/abs/2510.00902"> uncovering ML researchers' intuitions on transfer learning in medical image classification</a>.
             </td>
         </tr> 
-        <tr>
-            <td> May 2025: </td> 
-            <td> Dataset-centric paper accepted at MIUA 2025! Check out our work, <a href="https://arxiv.org/abs/2309.02244"> Augmenting Chest X-ray Datasets with Non-Expert Annotations</a>, and <a href="https://zenodo.org/records/14944064/"> NEATX dataset</a>.
-            </td>
-        </tr> 
     </table>
 </div>
