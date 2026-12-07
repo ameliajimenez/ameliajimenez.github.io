@@ -18,17 +18,10 @@ author_profile: true
 {%- endfor -%}{%- endfor %}
 
 <div class="talks">
-  <p class="talks-summary">
-    <span><strong>{{ n_talks }}</strong> talks</span>
-    <span><strong>{{ n_invited }}</strong> invited</span>
-    <span><strong>{{ n_posters }}</strong> posters</span>
-  </p>
 
   {% for g in site.data.talks %}
   <section class="talk-group">
-    <h2 class="talk-title">{{ g.title }}
-      {%- if g.paper %} <a class="talk-paper" href="{{ base_path }}/publications/#{{ g.paper }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>{% endif %}
-    </h2>
+    <h2 class="talk-title">{{ g.title }} </h2>
     <ul class="talk-events">
       {% for e in g.events %}
       {%- case e.type -%}

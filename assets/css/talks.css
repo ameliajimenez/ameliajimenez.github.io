@@ -23,14 +23,6 @@
   padding-bottom: 0.35em;
   border-bottom: 2px solid var(--t-accent);
 }
-.talk-paper {
-  display: inline-flex; align-items: center; gap: 0.3em;
-  margin-left: 0.4em; padding: 0.05em 0.55em;
-  border: 1px solid var(--t-rule); border-radius: 999px;
-  font-size: 0.68em; font-weight: 400; vertical-align: 0.15em;
-  color: var(--t-text) !important; text-decoration: none !important; white-space: nowrap;
-}
-.talk-paper:hover { border-color: var(--t-accent); color: var(--t-accent) !important; background: var(--t-accent-soft); }
 
 .talk-events { list-style: none; margin: 0; padding: 0; }
 .talk-event {
