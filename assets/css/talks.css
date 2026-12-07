@@ -8,13 +8,8 @@
   --t-rule: #e3e6e8;
 }
 
-.talks-summary {
-  display: flex; flex-wrap: wrap; gap: 0.5em 1.4em;
-  font-size: 0.85em; color: var(--t-muted);
-  margin: 0 0 1.8em;
-}
-.talks-summary strong { color: var(--t-accent); font-size: 1.25em; margin-right: 0.15em; }
 
+.talks { padding-top: 0.8em; }
 .talk-group { margin: 0 0 1.9em; }
 .talk-title {
   font-size: 1.02em;
